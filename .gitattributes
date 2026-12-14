@@ -1,0 +1,4 @@
+* text=auto
+*.zip -text
+*.jar -text
+*.keystore -text
